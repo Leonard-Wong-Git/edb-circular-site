@@ -81,7 +81,7 @@ Sent on: `load`, `ResizeObserver` body resize, and twice after load
 The OG metadata (added in **v3.0.48**) is configured for:
 - `og:title` — EDB 通告智能分析系統
 - `og:description` — AI 即時解讀教育局通告，自動提取摘要、識別截止日期與角色職責
-- `og:image` — `https://circular.minny.app/assets/og-image.png` (1729×910)
+- `og:image` — `https://circular.minny.app/assets/og-image.png` (1200×630)
 - `og:url`, `og:site_name`, `og:locale=zh_HK`
 - `twitter:card=summary_large_image`, `twitter:image`
 
