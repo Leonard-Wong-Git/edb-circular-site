@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T10:58:05.444543Z",
-  "feedGeneratedAt": "2026-12-11T10:57:51Z",
+  "generatedAt": "2026-12-11T19:54:46.660420Z",
+  "feedGeneratedAt": "2026-12-11T19:54:30Z",
   "overallStatus": "PASS",
   "counts": {
     "records": 299,
@@ -23,7 +23,7 @@
       "label": "Feed 結構完整（circulars 陣列 + generated_at）",
       "severity": "BLOCKER",
       "status": "PASS",
-      "detail": "circulars=list generated_at='2026-12-11T10:57:51Z'",
+      "detail": "circulars=list generated_at='2026-12-11T19:54:30Z'",
       "offenders": [],
       "offender_total": 0
     },
@@ -41,7 +41,7 @@
       "label": "記錄數只可增加不可減少（對比上一版）",
       "severity": "BLOCKER",
       "status": "PASS",
-      "detail": "上一版=298 本次=299 · 沒有記錄消失",
+      "detail": "上一版=299 本次=299 · 沒有記錄消失",
       "offenders": [],
       "offender_total": 0
     },
