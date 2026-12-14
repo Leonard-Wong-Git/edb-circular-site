@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-13T22:57:49.797319Z",
-  "feedGeneratedAt": "2026-12-13T22:57:34Z",
-  "overallStatus": "PASS",
+  "generatedAt": "2026-12-14T02:35:48.735334Z",
+  "feedGeneratedAt": "2026-12-14T02:34:24Z",
+  "overallStatus": "WARN",
   "counts": {
     "records": 299,
-    "PASS": 29,
+    "PASS": 28,
     "BLOCKER": 0,
     "ERROR": 0,
-    "WARN": 0,
+    "WARN": 1,
     "INFO": 0
   },
   "version": "v3.2.0",
@@ -23,7 +23,7 @@
       "label": "Feed 結構完整（circulars 陣列 + generated_at）",
       "severity": "BLOCKER",
       "status": "PASS",
-      "detail": "circulars=list generated_at='2026-12-13T22:57:34Z'",
+      "detail": "circulars=list generated_at='2026-12-14T02:34:24Z'",
       "offenders": [],
       "offender_total": 0
     },
@@ -235,10 +235,12 @@
       "id": "PDF_LINKS_REACHABLE",
       "label": "PDF 連結可達（抽樣，已略過標示撤回者）",
       "severity": "WARN",
-      "status": "PASS",
-      "detail": "抽驗 15 條（自 659 條可用連結中抽出，已略過 203 條屬已撤回通告）· 0 條無法連通",
-      "offenders": [],
-      "offender_total": 0
+      "status": "WARN",
+      "detail": "抽驗 15 條（自 659 條可用連結中抽出，已略過 203 條屬已撤回通告）· 1 條無法連通",
+      "offenders": [
+        "EDBCM091/2026: ConnectTimeout https://applications.edb.gov.hk/circular/upload/EDBCM/EDBCM26091E.pdf"
+      ],
+      "offender_total": 1
     },
     {
       "id": "SOURCE_AVAILABILITY",
