@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T18:00:48.889349Z",
-  "feedGeneratedAt": "2026-12-23T18:00:34Z",
+  "generatedAt": "2026-12-24T01:34:50.146690Z",
+  "feedGeneratedAt": "2026-12-24T01:34:38Z",
   "overallStatus": "PASS",
   "counts": {
     "records": 308,
@@ -23,7 +23,7 @@
       "label": "Feed 結構完整（circulars 陣列 + generated_at）",
       "severity": "BLOCKER",
       "status": "PASS",
-      "detail": "circulars=list generated_at='2026-12-23T18:00:34Z'",
+      "detail": "circulars=list generated_at='2026-12-24T01:34:38Z'",
       "offenders": [],
       "offender_total": 0
     },
