@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T01:47:22.501938Z",
-  "feedGeneratedAt": "2026-12-31T01:47:12Z",
+  "generatedAt": "2026-12-31T11:20:15.250283Z",
+  "feedGeneratedAt": "2026-12-31T11:19:43Z",
   "overallStatus": "PASS",
   "counts": {
     "records": 308,
@@ -12,9 +12,9 @@
   },
   "version": "v3.2.0",
   "sourceStatus": {
-    "available": 239,
+    "available": 273,
     "partial": 0,
-    "withdrawn": 69,
+    "withdrawn": 35,
     "unknown": 0
   },
   "checks": [
@@ -23,7 +23,7 @@
       "label": "Feed 結構完整（circulars 陣列 + generated_at）",
       "severity": "BLOCKER",
       "status": "PASS",
-      "detail": "circulars=list generated_at='2026-12-31T01:47:12Z'",
+      "detail": "circulars=list generated_at='2026-12-31T11:19:43Z'",
       "offenders": [],
       "offender_total": 0
     },
@@ -236,7 +236,7 @@
       "label": "PDF 連結可達（抽樣，已略過標示撤回者）",
       "severity": "WARN",
       "status": "PASS",
-      "detail": "抽驗 15 條（自 686 條可用連結中抽出，已略過 203 條屬已撤回通告）· 0 條無法連通",
+      "detail": "抽驗 15 條（自 786 條可用連結中抽出，已略過 103 條屬已撤回通告）· 0 條無法連通",
       "offenders": [],
       "offender_total": 0
     },
@@ -245,7 +245,7 @@
       "label": "原文撤回數無突變（單次 +10 即警告）",
       "severity": "WARN",
       "status": "PASS",
-      "detail": "可用 239 · 部分 0 · 已撤回 69 · 未檢查 0 · 對比上次 69 → 69",
+      "detail": "可用 273 · 部分 0 · 已撤回 35 · 未檢查 0 · 對比上次 69 → 35",
       "offenders": [],
       "offender_total": 0
     },
