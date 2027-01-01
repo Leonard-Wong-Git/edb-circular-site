@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T01:57:43.336491Z",
-  "feedGeneratedAt": "2027-01-01T01:57:15Z",
+  "generatedAt": "2027-01-01T11:31:03.153991Z",
+  "feedGeneratedAt": "2027-01-01T11:30:50Z",
   "overallStatus": "ERROR",
   "counts": {
     "records": 308,
@@ -23,7 +23,7 @@
       "label": "Feed 結構完整（circulars 陣列 + generated_at）",
       "severity": "BLOCKER",
       "status": "PASS",
-      "detail": "circulars=list generated_at='2027-01-01T01:57:15Z'",
+      "detail": "circulars=list generated_at='2027-01-01T11:30:50Z'",
       "offenders": [],
       "offender_total": 0
     },
@@ -245,7 +245,7 @@
       "label": "原文撤回數無突變（單次 +10 即警告）",
       "severity": "WARN",
       "status": "PASS",
-      "detail": "可用 308 · 部分 0 · 已撤回 0 · 未檢查 0 · 對比上次 35 → 0",
+      "detail": "可用 308 · 部分 0 · 已撤回 0 · 未檢查 0 · 對比上次 0 → 0",
       "offenders": [],
       "offender_total": 0
     },
