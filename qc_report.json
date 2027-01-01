@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-31T18:55:17.990222Z",
-  "feedGeneratedAt": "2026-12-31T18:55:02Z",
-  "overallStatus": "PASS",
+  "generatedAt": "2027-01-01T01:57:43.336491Z",
+  "feedGeneratedAt": "2027-01-01T01:57:15Z",
+  "overallStatus": "ERROR",
   "counts": {
     "records": 308,
-    "PASS": 29,
+    "PASS": 28,
     "BLOCKER": 0,
-    "ERROR": 0,
+    "ERROR": 1,
     "WARN": 0,
     "INFO": 0
   },
   "version": "v3.2.0",
   "sourceStatus": {
-    "available": 273,
+    "available": 308,
     "partial": 0,
-    "withdrawn": 35,
+    "withdrawn": 0,
     "unknown": 0
   },
   "checks": [
@@ -23,7 +23,7 @@
       "label": "Feed 結構完整（circulars 陣列 + generated_at）",
       "severity": "BLOCKER",
       "status": "PASS",
-      "detail": "circulars=list generated_at='2026-12-31T18:55:02Z'",
+      "detail": "circulars=list generated_at='2027-01-01T01:57:15Z'",
       "offenders": [],
       "offender_total": 0
     },
@@ -94,11 +94,11 @@
       "id": "OFFICIAL_TEXT",
       "label": "原文長度達 40 字（來源仍可取得者）",
       "severity": "ERROR",
-      "status": "PASS",
-      "detail": "306/308 有原文 · 2 筆因教育局已撤回原文而無法補回（不計為缺陷）",
+      "status": "ERROR",
+      "detail": "306/308 有原文",
       "offenders": [
-        "EDBCM023/2026（來源：withdrawn）",
-        "EDBCM008/2026（來源：withdrawn）"
+        "EDBCM023/2026（來源：available）",
+        "EDBCM008/2026（來源：available）"
       ],
       "offender_total": 2
     },
@@ -236,7 +236,7 @@
       "label": "PDF 連結可達（抽樣，已略過標示撤回者）",
       "severity": "WARN",
       "status": "PASS",
-      "detail": "抽驗 15 條（自 786 條可用連結中抽出，已略過 103 條屬已撤回通告）· 0 條無法連通",
+      "detail": "抽驗 15 條（自 889 條可用連結中抽出，已略過 0 條屬已撤回通告）· 0 條無法連通",
       "offenders": [],
       "offender_total": 0
     },
@@ -245,7 +245,7 @@
       "label": "原文撤回數無突變（單次 +10 即警告）",
       "severity": "WARN",
       "status": "PASS",
-      "detail": "可用 273 · 部分 0 · 已撤回 35 · 未檢查 0 · 對比上次 35 → 35",
+      "detail": "可用 308 · 部分 0 · 已撤回 0 · 未檢查 0 · 對比上次 35 → 0",
       "offenders": [],
       "offender_total": 0
     },
